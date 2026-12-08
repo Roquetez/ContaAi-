@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-fundo text-escuro font-sans;
+}
+
+.pagina {
+  @apply flex min-h-screen;
+}
+
+.conteudo {
+  @apply flex-1 px-4 py-6 lg:px-10 lg:py-8;
+}
