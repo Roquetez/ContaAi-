@@ -143,3 +143,36 @@ body {
 .botao-escuro {
   @apply bg-escuro-claro text-white hover:bg-gray-700;
 }
+
+/* GRAFICO */
+.card-topo {
+  @apply flex flex-wrap justify-between gap-3;
+}
+
+.card-titulo {
+  @apply font-bold;
+}
+
+.card-subtitulo {
+  @apply text-xs text-cinza mt-0.5;
+}
+
+.select {
+  @apply w-auto text-gray-600;
+}
+
+.bolinha {
+  @apply inline-block w-2 h-2 rounded-full mr-1;
+}
+
+.grafico {
+  @apply flex gap-3 mt-5;
+}
+
+.grafico-eixo-y {
+  @apply h-56 flex flex-col justify-between text-[10px] text-gray-400;
+}
+
+.grafico-eixo-x {
+  @apply flex justify-between mt-2 text-[10px] text-gray-400;
+}
