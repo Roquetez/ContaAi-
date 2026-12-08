@@ -13,3 +13,48 @@ body {
 .conteudo {
   @apply flex-1 px-4 py-6 lg:px-10 lg:py-8;
 }
+
+/* MENU LATERAL */
+.sidebar {
+  @apply hidden lg:flex flex-col w-64 h-screen sticky top-0 bg-white border-r border-borda px-4 py-6;
+}
+
+.logo {
+  @apply flex items-center gap-3 px-2;
+}
+
+.logo-icone {
+  @apply w-11 h-11 flex items-center justify-center rounded-xl bg-roxo-50 text-roxo-600;
+}
+
+.logo-nome {
+  @apply font-bold;
+}
+
+.logo-sub {
+  @apply text-[10px] font-bold uppercase tracking-widest text-roxo-600;
+}
+
+.menu-titulo {
+  @apply text-[10px] font-bold uppercase tracking-widest text-cinza px-3 mb-2;
+}
+
+.menu-link {
+  @apply flex items-center gap-3 px-3 py-2.5 mb-1 rounded-xl text-sm text-gray-500 hover:bg-gray-50 hover:text-escuro;
+}
+
+.menu-ativo {
+  @apply bg-roxo-50 text-roxo-600 font-medium hover:bg-roxo-50 hover:text-roxo-600;
+}
+
+.menu-ponto {
+  @apply ml-auto w-1.5 h-1.5 rounded-full bg-roxo-600;
+}
+
+.usuario {
+  @apply flex items-center gap-3 mt-4 pt-4 border-t border-borda;
+}
+
+.avatar {
+  @apply w-9 h-9 flex items-center justify-center rounded-full bg-escuro text-white text-xs font-bold;
+}
