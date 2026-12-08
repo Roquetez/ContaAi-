@@ -58,3 +58,40 @@ body {
 .avatar {
   @apply w-9 h-9 flex items-center justify-center rounded-full bg-escuro text-white text-xs font-bold;
 }
+
+/* CABEÇALHO */
+.cabecalho {
+  @apply flex flex-col gap-4 sm:flex-row sm:justify-between;
+}
+
+.data {
+  @apply text-xs font-medium text-roxo-600;
+}
+
+.titulo {
+  @apply text-xl sm:text-2xl font-bold mt-1;
+}
+
+.input {
+  @apply h-10 w-full rounded-xl border border-borda bg-white px-4 text-sm focus:outline-none focus:border-roxo-500;
+}
+
+.busca {
+  @apply relative flex-1 sm:w-64;
+}
+
+.busca input {
+  @apply pl-10;
+}
+
+.busca-icone {
+  @apply w-4 h-4 absolute left-3.5 top-3 text-gray-400;
+}
+
+.botao-icone {
+  @apply relative w-10 h-10 flex items-center justify-center rounded-xl border border-borda bg-white text-gray-500;
+}
+
+.notificacao {
+  @apply absolute top-2 right-2.5 w-2 h-2 rounded-full bg-red-500;
+}
