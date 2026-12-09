@@ -651,9 +651,23 @@ video {
   background-color: rgb(91 92 240 / var(--tw-bg-opacity, 1));
 }
 
+.bg-sky-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(240 249 255 / var(--tw-bg-opacity, 1));
+}
+
 .bg-yellow-400 {
   --tw-bg-opacity: 1;
   background-color: rgb(250 204 21 / var(--tw-bg-opacity, 1));
+}
+
+.bg-yellow-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 252 232 / var(--tw-bg-opacity, 1));
+}
+
+.text-right {
+  text-align: right;
 }
 
 .text-sm {
@@ -681,6 +695,11 @@ video {
 .text-cinza {
   --tw-text-opacity: 1;
   color: rgb(138 147 166 / var(--tw-text-opacity, 1));
+}
+
+.text-escuro {
+  --tw-text-opacity: 1;
+  color: rgb(5 10 36 / var(--tw-text-opacity, 1));
 }
 
 .text-gray-300 {
@@ -716,6 +735,16 @@ video {
 .text-roxo-600 {
   --tw-text-opacity: 1;
   color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}
+
+.text-sky-600 {
+  --tw-text-opacity: 1;
+  color: rgb(2 132 199 / var(--tw-text-opacity, 1));
+}
+
+.text-yellow-600 {
+  --tw-text-opacity: 1;
+  color: rgb(202 138 4 / var(--tw-text-opacity, 1));
 }
 
 body {
@@ -1258,6 +1287,59 @@ body {
   padding: 1rem;
 }
 
+/* MOVIMENTAÇÕES */
+
+.ver-todas {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  --tw-text-opacity: 1;
+  color: rgb(107 114 128 / var(--tw-text-opacity, 1));
+}
+
+.ver-todas:hover {
+  --tw-text-opacity: 1;
+  color: rgb(79 70 229 / var(--tw-text-opacity, 1));
+}
+
+.lista {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+@media (min-width: 768px) {
+  .lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    -moz-column-gap: 2.5rem;
+         column-gap: 2.5rem;
+  }
+}
+
+.movimentacao {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-top-width: 1px;
+  --tw-border-opacity: 1;
+  border-color: rgb(233 236 242 / var(--tw-border-opacity, 1));
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+}
+
+.sigla {
+  display: flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  font-size: 11px;
+  font-weight: 700;
+}
+
 @media (min-width: 640px) {
   .sm\:col-span-2 {
     grid-column: span 2 / span 2;
@@ -1265,6 +1347,10 @@ body {
 }
 
 @media (min-width: 1280px) {
+  .xl\:col-span-12 {
+    grid-column: span 12 / span 12;
+  }
+
   .xl\:col-span-3 {
     grid-column: span 3 / span 3;
   }

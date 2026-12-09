@@ -197,3 +197,20 @@ body {
 .aviso {
   @apply mt-6 p-4 rounded-xl bg-roxo-50;
 }
+
+/* MOVIMENTAÇÕES */
+.ver-todas {
+  @apply flex items-center gap-1 text-sm text-gray-500 hover:text-roxo-600;
+}
+
+.lista {
+  @apply grid grid-cols-1 md:grid-cols-2 md:gap-x-10 mt-5;
+}
+
+.movimentacao {
+  @apply flex items-center gap-3 py-3.5 border-t border-borda;
+}
+
+.sigla {
+  @apply w-10 h-10 flex items-center justify-center rounded-lg text-[11px] font-bold;
+}
