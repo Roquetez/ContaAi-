@@ -176,3 +176,24 @@ body {
 .grafico-eixo-x {
   @apply flex justify-between mt-2 text-[10px] text-gray-400;
 }
+
+/* METAS */
+.meta {
+  @apply mt-5;
+}
+
+.barra {
+  @apply w-full h-1.5 mt-2 rounded-full bg-gray-100;
+}
+
+.barra-preenchida {
+  @apply h-1.5 rounded-full;
+}
+
+.meta-texto {
+  @apply text-[11px] text-cinza mt-1.5;
+}
+
+.aviso {
+  @apply mt-6 p-4 rounded-xl bg-roxo-50;
+}
